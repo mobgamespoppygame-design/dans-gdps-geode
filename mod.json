@@ -1,0 +1,14 @@
+{
+    "geode": "6.1.0",
+    "gd": {
+        "android": "2.2091"
+    },
+    "id": "mobgamespopygame.dans-gdps",
+    "name": "Dans GDPS",
+    "version": "v1.0.0",
+    "developer": "mobgamespopygame",
+    "description": "Play Dans GDPS directly in Geode, no GDPS Switcher needed.",
+    "dependencies": {
+        "km7dev.server_api": ">=4.1.1"
+    }
+}
